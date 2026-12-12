@@ -1,0 +1,480 @@
+{
+    "name":  "NewYear2027",
+    "minecraft":  "26.3",
+    "fabricLoader":  "0.20.1",
+    "mods":  [
+                 {
+                     "file":  "a-little-furniture-mod-1.11.1.jar",
+                     "url":  "https://cdn.modrinth.com/data/aYdScSxc/versions/NGggaDqM/a-little-furniture-mod-1.11.1.jar",
+                     "sha512":  "89af38d3c1c05067b214b044d132a22ef6842780216962e64533d7169c107c876d547f40516025856c6c8d46104cddb6f4cb6b29bdd068aab3e741603cd03270",
+                     "size":  3790787
+                 },
+                 {
+                     "file":  "architectury-fabric-22.1.7-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/lhGA9TYQ/versions/BqvOgTp1/architectury-fabric-22.1.7.jar",
+                     "sha512":  "fb3f351c63ce6dea91b71b596a63a540e72c964522d537af1ca0f12ca09e57d06d418f9d89463cc5042ad0f6ec4ca9db07dae9f1225928ebdb1669d7bb902bdb",
+                     "size":  652866
+                 },
+                 {
+                     "file":  "Arrow-Trident-Pearl-Trails26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/bVQ2hBn4/versions/nzdP1D9W/Arrow-Trident-Pearl-Trails26.3.jar",
+                     "sha512":  "cb5c08560ad72ea70d6fb2b53b10fc18a497418c924fcf25296216b56d93c608d1e666f28c3ff34a2de2be683dc4ff05d7493c8df9eb5af8bcc248753045f0d6",
+                     "size":  14032
+                 },
+                 {
+                     "file":  "atmosfera-2.7.5-mc26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/28G1xpgF/versions/DgyJqwEk/atmosfera-2.7.5%2Bmc26.3.jar",
+                     "sha512":  "c3af36daca118aa5f6fffafd42a24437707e0ac5ff94d33cee069d2435f6e8dfcde16489c957ac4d8d53d1744dea2775bc6c48066b95a2aaa64d1dff683fc107",
+                     "size":  64189796
+                 },
+                 {
+                     "file":  "bclib-26.3.5-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/7bdKEtKC/versions/oNemax6N/bclib-26.3.5-fabric.jar",
+                     "sha512":  "b267f72c973a2b8c3c22bc9659e5e22b8c1c6fb56e073e11a30b1acc03c0cf6e2029bfb1fe64535fb36210ddec877ee8e8f560cde56316e911fd424c6036d5ee",
+                     "size":  1530306
+                 },
+                 {
+                     "file":  "better-nether-26.3.8-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/fxX3RlL5/versions/SDeULzdw/better-nether-26.3.8-fabric.jar",
+                     "sha512":  "bde920f1665c120cb67e64749c2401966ef846acbe4f34da322804d78f296a6ed4c4c4ce57d391cae4db0039db487d37965712804b4511acfa899736bb253bcf",
+                     "size":  27229309
+                 },
+                 {
+                     "file":  "better-snowy-biome-v2.6-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/qW8hUuD1/versions/2h5DV1cc/better-snowy-biome-v2.6.jar",
+                     "sha512":  "ef91fd007a7fd5035092abe8dd8a012b8becd52d43f70e7b84777b84e40b2b76a9e7b53a703a72450c809fa41cc079d93a15d4df4bf760f4bcf9a8d0e354f232",
+                     "size":  1427667
+                 },
+                 {
+                     "file":  "BetterChristmasChests-26.3-Fabric-1.2.jar",
+                     "url":  "https://cdn.modrinth.com/data/b3i8I42n/versions/p9bSHUwW/BetterChristmasChests-26.3-Fabric-1.2.jar",
+                     "sha512":  "063e7b048d3a29610407e02f4591122887bf28f27b26c14f219d3f7391b5dae8f1e2b720cb4ae1bc74c2c47369961e53e062daca9eeb1567ba3e23cce4c65ada",
+                     "size":  153284
+                 },
+                 {
+                     "file":  "cinematic_respawn-26.3-fabric-1.5.0.jar",
+                     "url":  "https://cdn.modrinth.com/data/CFJWaa89/versions/hPF4yHQE/cinematic_respawn-26.3-fabric-1.5.0.jar",
+                     "sha512":  "67d943df1b97b34e6584b85d518b1b745cc255599f87c4736e0a1197379b36010321b8a98d20ceb1e523d63cbf63e03c61c0b9a39de50e2ad91aded816838ecd",
+                     "size":  173696
+                 },
+                 {
+                     "file":  "cloth-config-fabric-26.3.159.jar",
+                     "url":  "https://cdn.modrinth.com/data/9s6osm5g/versions/fg2uyxOW/cloth-config-fabric-26.3.159.jar",
+                     "sha512":  "8924e19d41845096724fa10f3717bc51964a0edbbbcad0ff1e6c6187a398b08f356e49579a657c2dc44a7f92e3850771f3ca70bf8c1f654de60425163b91dbb1",
+                     "size":  1135009
+                 },
+                 {
+                     "file":  "clumps-fabric-26.3-26.3.2.jar",
+                     "url":  "https://cdn.modrinth.com/data/Wnxd13zP/versions/J4I1wxJZ/Clumps-fabric-26.3-26.3.2.jar",
+                     "sha512":  "8c166ae97e1999d0f213d0a181d6ef87b99648016c92c9aa1414d2c2e24364b12549569cd7e247a3d675df703ae6a8a88fc175d3f527818c710578408508c8ab",
+                     "size":  20154
+                 },
+                 {
+                     "file":  "cozy_christmas-26.3-fabric-1.0.0.jar",
+                     "url":  "https://cdn.modrinth.com/data/xMmkItAh/versions/c6pPfDMz/cozy_christmas-26.3-fabric-1.0.0.jar",
+                     "sha512":  "1b9aeeb06f548f45eca5638740c68f04886f8f5aeb3a2a99f31df032ad4e4dafadc224624c426f78659ffd6b24afa862a2cb74a020e31e7c4b4e764c722accca",
+                     "size":  1449662
+                 },
+                 {
+                     "file":  "decorationx_christmas-1.3.0+fabric-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/7COzXwtc/versions/mbvfWSkc/decorationx_christmas-1.3.0%2Bfabric-26.3.jar",
+                     "sha512":  "a7fff81a2a93c052d4fa79024c1197eea49d6f78f518a73a2d63fddc95cf2a5f5494e2a4a78696152466e61a105b08aa48c8c272dece4044c81f6cff133388b1",
+                     "size":  4827611
+                 },
+                 {
+                     "file":  "deimos-26.3-fabric-2.9.jar",
+                     "url":  "https://cdn.modrinth.com/data/WQaxNzFg/versions/k9QynOpO/deimos-26.3-fabric-2.9.jar",
+                     "sha512":  "bd5b822d697980c277eb86e0e1da137add5a50af0dbc91ad2df7761b145db8a674b811bf8501b50e8dd4b426fd9700efa3e4b7bf95674421fa98dbef66b19dc0",
+                     "size":  101177
+                 },
+                 {
+                     "file":  "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+                     "url":  "https://cdn.modrinth.com/data/pZ2wrerK/versions/TYkuVa5C/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+                     "sha512":  "9985654cd3b1e601d2b6dde3ed950cfdce35369ee44c3694d576dfb18396823e496f739eb148e5217b144cfa41fece45ee29e14a3274d992bb0780c7eac501bb",
+                     "size":  2246411
+                 },
+                 {
+                     "file":  "enchancement-fabric-26.3-r4.jar",
+                     "url":  "https://cdn.modrinth.com/data/6hN1V6wJ/versions/wsmJktf2/enchancement-fabric-26.3-r4.jar",
+                     "sha512":  "026ba47059f969c987b6d191afaaee0dae206003c5bfc3e7907f48651e80351e99a567fbdeedcb9439134da22c27d383c74d65de4b0ce1af370da5d3e75c7f76",
+                     "size":  2200345
+                 },
+                 {
+                     "file":  "fabric-api-0.166.2+26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar",
+                     "sha512":  "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
+                     "size":  1797523
+                 },
+                 {
+                     "file":  "Female-Gender-Mod-5.0.0+mc26.3-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/bcOsQHnC/versions/9HvDgPhr/Female-Gender-Mod-5.0.0%2Bmc26.3-fabric.jar",
+                     "sha512":  "171eee5de9a90cc47f01ce8c4794afcbdaa80340f34291606adc6671e1e8522893e334d7bef33d788347e0670baac81c7b850cf6674bdec88b094a9242b79987",
+                     "size":  1218389
+                 },
+                 {
+                     "file":  "forgeconfigapiport-v26.3.1-mc26.3.x-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/ohNO6lps/versions/JpKvrr9J/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+                     "sha512":  "b9339c21e14beec2eae0ca215317284bcaacef72e1d1dee8b3dfbe2de0eefaa758a172446df85419b6534557c479abe972d7d21f4ec194f2d436f9ed4329cb9f",
+                     "size":  609574
+                 },
+                 {
+                     "file":  "geckolib-fabric-26.3-5.5.7.jar",
+                     "url":  "https://cdn.modrinth.com/data/8BmcQJ2H/versions/kSxHvs99/geckolib-fabric-26.3-5.5.7.jar",
+                     "sha512":  "c7c89bd6c5f2801ef1575e2e1212202f5a3eff480d73503beff12b1d60dfb751112fccf36e36c243b26b6b492261cef12d8b2c1a92a734bb0b621daa8c158fc5",
+                     "size":  1191230
+                 },
+                 {
+                     "file":  "hiddenspoils-1.0.1-fabric-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/JTg8vcyr/versions/h6K0RSYF/hiddenspoils-1.0.1%2Bfabric-26.3.jar",
+                     "sha512":  "bee31fab73626af560bb25c5851a9ad2e6e1304e0d4878957358957a6a217ac9d6ef7e2593b9469692287e2a756e245ea4001905605325033b29337c04a4d405",
+                     "size":  31120
+                 },
+                 {
+                     "file":  "immersive_armors-1.8.3-26.3-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/eE2Db4YU/versions/tHoXDaqe/immersive_armors-1.8.3%2B26.3-fabric.jar",
+                     "sha512":  "9768018f550cefd4d3c7a456ff06b81787dd4d144d0d9f334b4f5e127359ca509f85fbc01530f34306ee8f0665b5300890a3587165105a66e2f1ee2511f6ae5b",
+                     "size":  1285675
+                 },
+                 {
+                     "file":  "inventorysorter-fabric-3.0.3-mc26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/5ibSyLAz/versions/xZbaHCic/inventorysorter-fabric-3.0.3%2Bmc26.3.jar",
+                     "sha512":  "8d24c49127e0cc5ba5c8714c5e0af0c818cd167dcca1f7c7d981588bef49a33c8fd650e7b999782217b6f0b9fc342a5c062dc3703fddeb2093e0f096e9294a82",
+                     "size":  3805616
+                 },
+                 {
+                     "file":  "iris-fabric-1.11.7+mc26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
+                     "sha512":  "d8d3312f77fc52a48e4a6cd836fda33669bdebcb4de0b8c0d30adc808b287330a533e0baef355cc1ce6336a26851d9775369a802a4666b7b7a6266af20088f42",
+                     "size":  2850938
+                 },
+                 {
+                     "file":  "jei-26.3-fabric-31.25.0.136.jar",
+                     "url":  "https://cdn.modrinth.com/data/u6dRKJwZ/versions/E9rh5OqA/jei-26.3-fabric-31.25.0.136.jar",
+                     "sha512":  "b0efb9f2d484c8f125c228428e1bcbc59de27d337494c193eb2efadfdeba545a2a9045abe56c78fe5aab20ad2b586a438b96cca521d5fc6bae4481922316aba2",
+                     "size":  7158502
+                 },
+                 {
+                     "file":  "journeymap-fabric-26.3-6.0.11.jar",
+                     "url":  "https://cdn.modrinth.com/data/lfHFW1mp/versions/IDrgcxOq/journeymap-fabric-26.3-6.0.11.jar",
+                     "sha512":  "74178b998b202cb0bc40850f0b951d14bdc2ee79636e6f68bffa01307b34f4d3eb6a77136cf366bf4137658af25e40e95133d636c1c3aae08bb4d34311245f77",
+                     "size":  4390864
+                 },
+                 {
+                     "file":  "Kiwi-mc26.3-Fabric-26.3.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/ufdDoWPd/versions/snxtNpZX/Kiwi-mc26.3-Fabric-26.3.3.jar",
+                     "sha512":  "bfc2b567fc8b7bc2f1f90c0566675b0d772a8156ac9a515f7e2f41805cfd232b68c1345fac548c28471108df87cc384ce667aa028cbba7466f6bd98de401ddb6",
+                     "size":  1627765
+                 },
+                 {
+                     "file":  "ks-elytra-trims-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/UWhKSUrl/versions/2agP2pv1/ks-elytra-trims-26.3.jar",
+                     "sha512":  "e86c821192679048885b2b84a5585c778ffe4ad6b3f43eb4037f2d1a21570ec72269ff7c3315fcf3ba3cdf679f754a4e88e3619463b90af362b097b99d84a1d5",
+                     "size":  34054
+                 },
+                 {
+                     "file":  "lios_overhauled_villages-0.1.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/piqpXT8s/versions/W0QfM1az/lios_overhauled_villages-0.1.3.jar",
+                     "sha512":  "f6abd1b99f413835f8141bb46d1597ac9be80866d5d2a12e8e9b6e461fda5c575660182f512fbc281b138e5303cbd28e2d6f512297bd6701f8995362f8f262ed",
+                     "size":  2692355
+                 },
+                 {
+                     "file":  "litematica-fabric-26.3-0.29.1.jar",
+                     "url":  "https://cdn.modrinth.com/data/bEpr0Arc/versions/ZqV316KY/litematica-fabric-26.3-0.29.1.jar",
+                     "sha512":  "45a8d468463afb97b3fc72efa168024ad69e670e77f5455ecf588583434a1787b32795edf5236579c32c828b02873efb39a4808caa08bbbaf1d8b6b090b160c3",
+                     "size":  1972556
+                 },
+                 {
+                     "file":  "malilib-fabric-26.3-0.30.2.jar",
+                     "url":  "https://cdn.modrinth.com/data/GcWjdA9I/versions/JX9bESec/malilib-fabric-26.3-0.30.2.jar",
+                     "sha512":  "8f17a5d70cb2f461aeb540f4a99de01c3351f8d3678d902d3d00cfe5d10c039fdc111c1079fe23aacb7936b793ad1cd045a8dc3a9e7926865820c254d92345b8",
+                     "size":  2081094
+                 },
+                 {
+                     "file":  "mcw-holidays-1.1.3-mc26.3fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/rH20L2Lp/versions/s54o5rUj/mcw-holidays-1.1.3-mc26.3fabric.jar",
+                     "sha512":  "078c180c682f79a0ed89bfc5937d8597e93c73ffe3310eb17b144e31b44a212ceb0cf5524d234f2f3bf7f0f520a52d0c7fb0fe291f8c79a846188abb51d9cb57",
+                     "size":  1025154
+                 },
+                 {
+                     "file":  "mebahel-rpg-quest-5.0.0-fabric-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/jNqtpcJu/versions/LAtzUlHa/mebahel-rpg-quest-5.0.0-fabric-26.3.jar",
+                     "sha512":  "1c9a1670f943cac303ae48dc150f4ba8c0af6a20ea736fb6daf22d818ff1ed37c444cdc3894037b7ecd6850c61727e5c1eb34d4412a6d006c39165d8f4aad4b4",
+                     "size":  3546074
+                 },
+                 {
+                     "file":  "mebahels-api-1.2.6-fabric-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/7PmL8Hql/versions/NDqwrssJ/mebahels-api-1.2.6-fabric-26.3.jar",
+                     "sha512":  "a7b8190aa6dee04841e282606d3d1ce6c94946096d65f4ec6cbedaf9a3f038c855b262643533a85eaf77fe1e67c3433ef2de23f04b1b87e81c53c31b0c429fbd",
+                     "size":  239158
+                 },
+                 {
+                     "file":  "mezz_config-26.3-fabric-0.7.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/OHxIqd3B/mezz_config-26.3-fabric-0.7.3.jar",
+                     "sha512":  "8438dcb7cd94af54b6ff20fb68da0157e8e8eae860a2d38e11fcd96a2ffa61af722f219af00bb78c53520ced919499b11698f40c915c7b09ff45f6d207695f96",
+                     "size":  390537
+                 },
+                 {
+                     "file":  "mobhop-fabric-26.3-1.1.0.jar",
+                     "url":  "https://cdn.modrinth.com/data/b03bAvy5/versions/GlN3n1ow/mobhop-fabric-26.3-1.1.0.jar",
+                     "sha512":  "ec1f89f4b7f8d9a8f6c6ca13330cfaeb7e4faa6b22e40ffc7f53ccc4a13254bba22ed6388187a758fb92573b8cf5becedee28ae87232677a904506cfeffae715",
+                     "size":  177847
+                 },
+                 {
+                     "file":  "modmenu-21.0.1-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/mOgUt4GM/versions/xckkBHD5/modmenu-21.0.1.jar",
+                     "sha512":  "d00d52d5342728da13a6237f76c50fc5fd1c62d8112ae4e07726bbc64d2019a76130d6b2968765df81c6499225588eacee6681eebc13c0ada3cad91fc8ab2984",
+                     "size":  862761
+                 },
+                 {
+                     "file":  "MoogsGlowUp-fabric-26.3-2.3.2.jar",
+                     "url":  "https://cdn.modrinth.com/data/iLlwyhcZ/versions/X2YISeQw/MoogsGlowUp-fabric-26.3-2.3.2.jar",
+                     "sha512":  "42b95bcb8e692b3aa46e4e74ac1ec068c8a7f94e88f6c8e7ce8e473ea357dd16fe22f1726dc44cfc574b1932aa3620700feefa1d032b6431b273bb857618f297",
+                     "size":  302543
+                 },
+                 {
+                     "file":  "naturalist-2.0.7-fabric-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/F8BQNPWX/versions/4SzCjLeS/naturalist-2.0.7-fabric-26.3.jar",
+                     "sha512":  "69ab0b21eddb4ca33e082be27803ddaff6f9241a1f33d05e6b0579dd62b1c90955e0d12cb855d05e8769bc46cb866a6f1c57951c01962def31505fda0217820c",
+                     "size":  11406776
+                 },
+                 {
+                     "file":  "PlayerAnimationLibMerged-1.2.7+mc.26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/ha1mEyJS/versions/kemJXVHZ/PlayerAnimationLibMerged-1.2.7%2Bmc.26.3.jar",
+                     "sha512":  "673dd58186e43c41a18f44aa24fa3bb386cf11e979c28b5663a32d7802f43c09908c7afd7e05083d5dd0129151152329d03a8c4a35095d53d4b78e3a6b131efc",
+                     "size":  400987
+                 },
+                 {
+                     "file":  "punchy-3.2b-fabric-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/8aoMKplv/versions/JRytS9VK/punchy-3.2b-fabric-26.3.jar",
+                     "sha512":  "58beb164c5f385ad73c3fc3bd75ff69b1fb87c69ddfc0697c99519692c4d83c5fe3dae184d0d025fb5c7f9bf2e1d05b9d0216ed632b7129c7b6b917a39e37b8f",
+                     "size":  5100736
+                 },
+                 {
+                     "file":  "ResourcefulLib-6.0.1.jar",
+                     "url":  "https://cdn.modrinth.com/data/G1hIVOrD/versions/P6Jq77km/ResourcefulLib-6.0.1.jar",
+                     "sha512":  "9850f92d59beb89e8c3e8ca55e56aacdd42500c4e6f560607e29549e3998f6c912e08bc6ec5350764751ced6a9d7821c4e6c545fb6194e8a0d0ac111c218cd87",
+                     "size":  458351
+                 },
+                 {
+                     "file":  "serversidehorror-26.3-fabric-5.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/RJ4U0qmn/versions/qa5o8qNC/serversidehorror-26.3-fabric-5.3.jar",
+                     "sha512":  "8e46a713066fb2273b389021a91b01c4cf2e130eba3320e68c08a9bb27880bc9c104921cd5ffb170e72df30eb18a9292ccf36148b597aedfe3f50035f59206d6",
+                     "size":  1176239
+                 },
+                 {
+                     "file":  "skinlayers3d-fabric-1.11.4-mc26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/zV5r3pPn/versions/gjM2TO0L/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+                     "sha512":  "1a93ba9f726f8053e111abbe225f67b85e74bdfb78955711218ef103e670bc2c0f011f5911bf725686b79a1b85cecbb1ba733bf1b2eaa2856e53c4f842680627",
+                     "size":  1892299
+                 },
+                 {
+                     "file":  "skinshuffle-2.15.1-26.3-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/3s19I5jr/versions/WXnNJOHg/skinshuffle-2.15.1%2B26.3-fabric.jar",
+                     "sha512":  "e05c2053bc883fffb2e0998a5a338e4d2ff4cbf3be8ba32ff1004847b3892030ffdc3f080197301cef0e32bf5b5f4ab8085170c0a67c88bf6553b54665a361c4",
+                     "size":  5127779
+                 },
+                 {
+                     "file":  "snowify-v2-1.0-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/1jBGvSKj/versions/603tJBBp/snowify-v2-1.0-26.3.jar",
+                     "sha512":  "b435d28ee82f8ff286c37d67e8fa4df519b9c172c40e6da4e573357c274fe8b6540663748973d747c44624ed3f298c6ffc373a204d57b86ac21a40449bceb0a2",
+                     "size":  333875
+                 },
+                 {
+                     "file":  "SnowRealMagic-mc26.3-Fabric-26.3.5.jar",
+                     "url":  "https://cdn.modrinth.com/data/iJNje1E8/versions/DQN2zZFo/SnowRealMagic-mc26.3-Fabric-26.3.5.jar",
+                     "sha512":  "9d4167b4c4992dadad06aaea4de4dceeadd54985bb5966fde089c6e48cd70c881ad74f33e762cc42b361932501f840f919bc3f5858aef7932869f2f2a9f2f64f",
+                     "size":  303763
+                 },
+                 {
+                     "file":  "snowundertrees-fabric-26.3-1.7.1.jar",
+                     "url":  "https://cdn.modrinth.com/data/Q3vyMuj2/versions/6F6foJH9/snowundertrees-fabric-26.3-1.7.1.jar",
+                     "sha512":  "bae2576b919fe32204be2d28cd0f01e54cd570ba130e503ed924755c2292e344b00ca8347ae168c47900bf024559097b079d65d6a71c9bc7e89b60f0fe325e74",
+                     "size":  252789
+                 },
+                 {
+                     "file":  "sodium-fabric-0.9.2+mc26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar",
+                     "sha512":  "f3f260f204b8ce5e8777c2c73f537956755ec61f3817b0b78b5e5568e8aa40f14891f146475075109747665c7c88a45ca0ca9a8df3c68d79c58ecdaa8d8c4b93",
+                     "size":  1908068
+                 },
+                 {
+                     "file":  "Stellarity-6.0.1.jar",
+                     "url":  "https://cdn.modrinth.com/data/bZgeDzN8/versions/WBiwFsvZ/Stellarity-6.0.1.jar",
+                     "sha512":  "77cc4ce50313f9051ddbfad5a9062b98edb4d596dba222c9c4df4a88ebcb68b08b5fa709432c6df44359e381568c7cb1c7cc8208983c772fb6182aa9443e33d1",
+                     "size":  12380235
+                 },
+                 {
+                     "file":  "strawberrylib-fabric-26.3-r2.jar",
+                     "url":  "https://cdn.modrinth.com/data/9Ya7Yyre/versions/fNvDDkHX/strawberrylib-fabric-26.3-r2.jar",
+                     "sha512":  "5025770e7ac3b5d8da204994496221bddeae3497bf0b5655bf3773a5a630b7ed1f6fe4f0f8a41e838da45af4b1c8e73b46260758c849e8aadc5c830d3becfd8d",
+                     "size":  1037555
+                 },
+                 {
+                     "file":  "theseus-fabric-26.3-1.1.0.jar",
+                     "url":  "https://cdn.modrinth.com/data/fx73ivjN/versions/bq5lUeVz/theseus-fabric-26.3-1.1.0.jar",
+                     "sha512":  "e82e907b364d408bbf1fa9ecc548ffa95ff15a902a574eee1b8939f5d6ec95ad40c669c583e8f2f2c42279aa32b75c90bcc07a6c36b0cc9ed053903a60885c1d",
+                     "size":  1628124
+                 },
+                 {
+                     "file":  "trade-cycling-fabric-1.0.2226.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/qpPoAL6m/versions/URzCi2W4/trade-cycling-fabric-1.0.22%2B26.3.jar",
+                     "sha512":  "454dfd7f0c89155dac0ddc2b1bd69486c439d27a21480d8ff6dac46c1e3b7809e0ae28101bd31fb869999ac2afa58c2b8f153046b85f9545cee432ae396b2cac",
+                     "size":  554921
+                 },
+                 {
+                     "file":  "voicechat-fabric-2.6.25+26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/9eGKb6K1/versions/yuPrCKIE/voicechat-fabric-2.6.25%2B26.3.jar",
+                     "sha512":  "7d995d1cc60cf5a91d12ff5d3e28503a3eb790dfc04494609acb3b1185fbd41e7d5300b0edb0dd054150062c4e934174b5f763ab1a66df63256a9cf3d92d6f1c",
+                     "size":  5614066
+                 },
+                 {
+                     "file":  "worldweaver-26.3.7-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/R8uGDQpB/versions/VtBwUBfJ/worldweaver-26.3.7-fabric.jar",
+                     "sha512":  "f950fd32567139bb6e9442814db89203c3a279e2cdae6dcd1f2a07c3bfd087f7492459a3c737fccc224a927a24e39d13f2005b17ad3be1323b7559c7dac1abdc",
+                     "size":  2501266
+                 },
+                 {
+                     "file":  "wunderlib-26.3.1-fabric-26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/HZmhgdJk/versions/2PGLqTEO/wunderlib-26.3.1-fabric.jar",
+                     "sha512":  "199f6feb45013efe575995c55c95528551abe3fe186aa84131deac0d1d6b833ee37caefa91cae3d59780760fd368a71da96443fc8a62a74f78dc76aaa9f0222f",
+                     "size":  386917
+                 },
+                 {
+                     "file":  "xplus-autofish-2.0.0-fabric-mc26.3.jar",
+                     "url":  "https://cdn.modrinth.com/data/2H1rLgy4/versions/lL8FJ9ok/xplus-autofish-2.0.0-fabric-mc26.3.jar",
+                     "sha512":  "2979eee50fedd88781114a5987c1cc7642f6d464f073543026fa43d0059bd58e3d948904546000bef992a1129ef13fbf900501dd9f2dce5c9494ce94e8ff92ac",
+                     "size":  165565
+                 }
+             ],
+    "localmods":  [
+                      {
+                          "file":  "croptopia-fabric-26.3-4.3.2.jar",
+                          "sha512":  "e36c2ebddb28fafa4361446cf2f1cf7dee09c900da223905f034220fd8c149769a069f1f7d38a81ebe867b04e2e6c6542c727837db841047cc6ba4f4e60fb796"
+                      },
+                      {
+                          "file":  "dungeons2-weapons-artifacts-0.4.1-fabric-26.3.jar",
+                          "sha512":  "180a52e4f0f1ebdeea483abd8fd54dc54677c2396d04883eb3381a07f80aaaacc6b21b2d4f2176be67c7d4d08d454fce8c5d37b4e7212c3e50619f790957bb53"
+                      },
+                      {
+                          "file":  "eating-animation-fork-26.3-5.2.3.jar",
+                          "sha512":  "60ecdd7340972823201e71721a711421c14362c23e253ce398a446d2c6eb9ff897c2cbc00747613c7b63af136c57236daaa255e4900918692da3e16f77ec342b"
+                      },
+                      {
+                          "file":  "epherolib-fabric-26.3-1.3.0.jar",
+                          "sha512":  "31d1f2b8414258386f873b8b08d970cf703b7a99aa9e435bd35aeefee738202fb174a6ee59b3130a0f842448c4410e7316291f2c0a340ca69c2a0f4171c0f3d1"
+                      },
+                      {
+                          "file":  "jolly-companions-fabric-26.3-1.0.8.jar",
+                          "sha512":  "601e8230aa3cebf912d78fb2d49a517f413663626f1dd66a1813124e38f660803c45b06dfa28026ada587700aaba1c1cbaf4045be2fe52b9c1760f7fda1ee137"
+                      },
+                      {
+                          "file":  "keepshot-1.1-26.3.jar",
+                          "sha512":  "13e3a14e1210a7d8026b1f99d0612c13d3de75981c79ccd5bfd5f39b13f079fcd3d45e0ea18da84c11738c66b1e77a3afac5b3868d81d820bb48f44e214efb5b"
+                      },
+                      {
+                          "file":  "komorebi_living-mc26.3-1.0.4-multiloader.jar",
+                          "sha512":  "2c330a88d8517fe36b8cf90b521205458e8147158a481c562acc22086ef5d86b6bebf84fc2b16e534753cc41ca2f5d30e57636a7aa486224bbe3922e48f5c1ac"
+                      },
+                      {
+                          "file":  "LivingWind-Fabric-26.3.x-v1.4.2.jar",
+                          "sha512":  "f63b75e710c7475d8ac8a28f75674572833cf15e85deb854ef8b42645c7109b381290c809d3582217ba559c00eb069af69979bb26097f94427653f341040fc6c"
+                      },
+                      {
+                          "file":  "marketfronts-fabric-26.3-1.0.0.jar",
+                          "sha512":  "a47b819e8b1c9c1c5b681dd9f74a0b2717a8f7cb38b7108c2adc4b1266e78a634806ace7da10f5d62465d9b90b3d8939ed331141c4162000b57d7a660576a9c0"
+                      },
+                      {
+                          "file":  "modern-living-fabric-0.1.0.jar",
+                          "sha512":  "132ba6d4d56e099a99d63085d9b4599e942d4a555b69ee06a6fb935b11ecdaac4193f66d65987e81123cbe98f3c27c2bd0301a57510f9ca5551ee0fe63e3cb1e"
+                      },
+                      {
+                          "file":  "newyearcounter-1.0.0.jar",
+                          "sha512":  "3b3232973c4cce00a12ba15745c2cd68f26a7bd5dc62ef3291cc38ce3cfed73461e1726f2d2c6f4a56088894da8eb551f6a8a5144c0660f40b58a00e8eebdf28"
+                      },
+                      {
+                          "file":  "petal_lullaby-fabric-1.2.0-26.3.jar",
+                          "sha512":  "5469c2460b06a5c192efc56f4f1a9e174e6182ccb3f9345788ff1e4945726b4c5a684703ba8d783dcba617d9f6ab027a08d38a0b8548dec354f98a541a2da916"
+                      },
+                      {
+                          "file":  "reel-n-creel-fabric-2.0.0-26.3.jar",
+                          "sha512":  "630198bb703d86067930f46a41ff0ce04322282bea50a343ca96c0cd7a56f8545f009b3bf794eb9657da7a67a0824d8ff24684801159c7569f9fea74f9e5b84f"
+                      },
+                      {
+                          "file":  "ssgl-1.2-26.3.jar",
+                          "sha512":  "50b5246a4ef4d45f105aa1eb35b37dc1926bcbb6fb10b30ee35730ba97c4d9a2156d9c45d523188c5e494cd67d168dc3f50c5e2975f7b58311c824dafa99bf73"
+                      },
+                      {
+                          "file":  "Sweaters-26.3-0.4.1.jar",
+                          "sha512":  "8a355b9a20b7af8e924e8774a23c94d6670da346cbc37b0bcc8851f77a5a635607c23f7f174743f952f41fa46cbc11a489a5e510bbdcbe45e73f353ec250a271"
+                      },
+                      {
+                          "file":  "tinytrains-1.1.0-beta-c6c32ea.jar",
+                          "sha512":  "449d8754b6ff218832f9a727c2ec515e47d9e3e062865a154fee3835f4670c243a6a5c341c984d54d33de2932c2a2725c5e26789916a3be2baa68b8bec9c946f"
+                      },
+                      {
+                          "file":  "wick-1.0.0mc26.3.jar",
+                          "sha512":  "af1ccc954fd0cac8129ac2f99baed7eba68645b6e220726a68e3a98cdb8e87e52c0beb2c1ac7dfede65f1f2afe6ba082b6c8de38dc00c41891289f77e433580f"
+                      },
+                      {
+                          "file":  "winterly-continued-0.11.2-mc26.3.jar",
+                          "sha512":  "769171d8cb5b9ba300ae50b95b70a6c5afc5d9fea9811e770d815e99bb69ff3a2ebf78dfb7a84d4f481152213679b43e4678a95a1fa9584edf8c4938fee92a18"
+                      }
+                  ],
+    "packs":  [
+                  {
+                      "sha512":  "02dd172f35f19806683a543cfa213117c6da0c23ba5a257e620586715dfbd0d61e9a0c85b265f2ac4c7475868e5084087a73a7fb6af947304857843a81faa723",
+                      "url":  "https://cdn.modrinth.com/data/GVW3MpmB/versions/XC3fqfHS/ChristmasPack_26.3_v3.3.zip",
+                      "file":  "ChristmasPack_26.3_v3.3.zip",
+                      "kind":  "resourcepacks"
+                  },
+                  {
+                      "sha512":  "61e406bc683cd60790f47475e15f05cc1610f592b12022d8796ced6135d96ae06674c86f435bbf399c630e448494a67ed7c14bb5be810ff9700f07634c6dcb44",
+                      "url":  "https://cdn.modrinth.com/data/DjNTMDAN/versions/9s1iElvV/Christmas%20Mobs.zip",
+                      "file":  "Christmas Mobs 26.3.zip",
+                      "kind":  "resourcepacks"
+                  },
+                  {
+                      "sha512":  "0e3834357c4dd569809bf80ba656e70348e00be3cc4e198d01e38390bba54e40dabc89d635f26459c5cff813e36a66fda421a724e10b3253be7c01aff02913a8",
+                      "url":  "https://cdn.modrinth.com/data/4he19j3A/versions/noqaGJTQ/Y%27all%2C%20It%27s%20Winter%21%20-%20v3.1.0.zip",
+                      "file":  "Yall Its Winter v3.1.0.zip",
+                      "kind":  "resourcepacks"
+                  },
+                  {
+                      "sha512":  "ab9afed723052f0e68793fcbb617fc8d801fb00e50cf938e0066129c7d5dc0c473ceed485d5d36889584d2659f70ef991e896aa0450307212b14efd259c38749",
+                      "url":  "https://cdn.modrinth.com/data/nKwooYkA/versions/kL6GhYtL/winter-overhaul-vanilla-1.0.0.zip",
+                      "file":  "winter-overhaul-vanilla-1.0.0.zip",
+                      "kind":  "resourcepacks"
+                  },
+                  {
+                      "sha512":  "81117bfeadc81e77974498db04b3bddb0e4af53022a875c1551c10c49c7999995843cbf8607ab5422b699059bad215c45894aa0c3c711de782b5db6deef94c84",
+                      "url":  "https://cdn.modrinth.com/data/VKH5bItN/versions/KQsHlEZV/Bog%27s%20Winter%20UI.zip",
+                      "file":  "Bogs Winter UI 1.1.2.zip",
+                      "kind":  "resourcepacks"
+                  },
+                  {
+                      "sha512":  "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
+                      "url":  "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+                      "file":  "ComplementaryReimagined_r5.10.1.zip",
+                      "kind":  "shaderpacks"
+                  },
+                  {
+                      "sha512":  "754f88b030fc26a6284bc7fdede886af494b227a67e716ce89c8ec5a185f8ad33d0aeac573245c5e39621ac5b24b4778d50ce566647135c2f1b2f63643901c69",
+                      "url":  "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip",
+                      "file":  "Solas Shader V3.9.zip",
+                      "kind":  "shaderpacks"
+                  },
+                  {
+                      "sha512":  "859cce5cb6f4601bdf3e26b94411d3434e080c3af71086910eea558f00b1e5f8fd318efe8294caf408a54e1e6e0e7a04e738948bdeefb493de48e23ce88dd250",
+                      "url":  "https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip",
+                      "file":  "BSL_v10.1.9.zip",
+                      "kind":  "shaderpacks"
+                  }
+              ],
+    "localpacks":  [
+                       {
+                           "file":  "RussianMods.zip",
+                           "kind":  "resourcepacks",
+                           "sha512":  "7b96e2cc263f59b330b01e4722aa562e1a148223a6733cb1f39baef05787bea1bafa940f55a505b1621b49f7283f048aa2b8508317833b6e547dfa908d314386"
+                       }
+                   ]
+}
