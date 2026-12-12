@@ -1,4 +1,4 @@
-{
+﻿{
     "name":  "NewYear2027",
     "version":  "1.0.0",
     "minecraft":  "26.3",
@@ -350,75 +350,93 @@
     "localmods":  [
                       {
                           "file":  "croptopia-fabric-26.3-4.3.2.jar",
-                          "sha512":  "e36c2ebddb28fafa4361446cf2f1cf7dee09c900da223905f034220fd8c149769a069f1f7d38a81ebe867b04e2e6c6542c727837db841047cc6ba4f4e60fb796"
+                          "sha512":  "e36c2ebddb28fafa4361446cf2f1cf7dee09c900da223905f034220fd8c149769a069f1f7d38a81ebe867b04e2e6c6542c727837db841047cc6ba4f4e60fb796",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/croptopia-fabric-26.3-4.3.2.jar"
                       },
                       {
                           "file":  "dungeons2-weapons-artifacts-0.4.1-fabric-26.3.jar",
-                          "sha512":  "180a52e4f0f1ebdeea483abd8fd54dc54677c2396d04883eb3381a07f80aaaacc6b21b2d4f2176be67c7d4d08d454fce8c5d37b4e7212c3e50619f790957bb53"
+                          "sha512":  "180a52e4f0f1ebdeea483abd8fd54dc54677c2396d04883eb3381a07f80aaaacc6b21b2d4f2176be67c7d4d08d454fce8c5d37b4e7212c3e50619f790957bb53",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/dungeons2-weapons-artifacts-0.4.1-fabric-26.3.jar"
                       },
                       {
                           "file":  "eating-animation-fork-26.3-5.2.3.jar",
-                          "sha512":  "60ecdd7340972823201e71721a711421c14362c23e253ce398a446d2c6eb9ff897c2cbc00747613c7b63af136c57236daaa255e4900918692da3e16f77ec342b"
+                          "sha512":  "60ecdd7340972823201e71721a711421c14362c23e253ce398a446d2c6eb9ff897c2cbc00747613c7b63af136c57236daaa255e4900918692da3e16f77ec342b",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/eating-animation-fork-26.3-5.2.3.jar"
                       },
                       {
                           "file":  "epherolib-fabric-26.3-1.3.0.jar",
-                          "sha512":  "31d1f2b8414258386f873b8b08d970cf703b7a99aa9e435bd35aeefee738202fb174a6ee59b3130a0f842448c4410e7316291f2c0a340ca69c2a0f4171c0f3d1"
+                          "sha512":  "31d1f2b8414258386f873b8b08d970cf703b7a99aa9e435bd35aeefee738202fb174a6ee59b3130a0f842448c4410e7316291f2c0a340ca69c2a0f4171c0f3d1",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/epherolib-fabric-26.3-1.3.0.jar"
                       },
                       {
                           "file":  "jolly-companions-fabric-26.3-1.0.8.jar",
-                          "sha512":  "601e8230aa3cebf912d78fb2d49a517f413663626f1dd66a1813124e38f660803c45b06dfa28026ada587700aaba1c1cbaf4045be2fe52b9c1760f7fda1ee137"
+                          "sha512":  "601e8230aa3cebf912d78fb2d49a517f413663626f1dd66a1813124e38f660803c45b06dfa28026ada587700aaba1c1cbaf4045be2fe52b9c1760f7fda1ee137",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/jolly-companions-fabric-26.3-1.0.8.jar"
                       },
                       {
                           "file":  "keepshot-1.1-26.3.jar",
-                          "sha512":  "13e3a14e1210a7d8026b1f99d0612c13d3de75981c79ccd5bfd5f39b13f079fcd3d45e0ea18da84c11738c66b1e77a3afac5b3868d81d820bb48f44e214efb5b"
+                          "sha512":  "13e3a14e1210a7d8026b1f99d0612c13d3de75981c79ccd5bfd5f39b13f079fcd3d45e0ea18da84c11738c66b1e77a3afac5b3868d81d820bb48f44e214efb5b",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/keepshot-1.1-26.3.jar"
                       },
                       {
                           "file":  "komorebi_living-mc26.3-1.0.4-multiloader.jar",
-                          "sha512":  "2c330a88d8517fe36b8cf90b521205458e8147158a481c562acc22086ef5d86b6bebf84fc2b16e534753cc41ca2f5d30e57636a7aa486224bbe3922e48f5c1ac"
+                          "sha512":  "2c330a88d8517fe36b8cf90b521205458e8147158a481c562acc22086ef5d86b6bebf84fc2b16e534753cc41ca2f5d30e57636a7aa486224bbe3922e48f5c1ac",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/komorebi_living-mc26.3-1.0.4-multiloader.jar"
                       },
                       {
                           "file":  "LivingWind-Fabric-26.3.x-v1.4.2.jar",
-                          "sha512":  "f63b75e710c7475d8ac8a28f75674572833cf15e85deb854ef8b42645c7109b381290c809d3582217ba559c00eb069af69979bb26097f94427653f341040fc6c"
+                          "sha512":  "f63b75e710c7475d8ac8a28f75674572833cf15e85deb854ef8b42645c7109b381290c809d3582217ba559c00eb069af69979bb26097f94427653f341040fc6c",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/LivingWind-Fabric-26.3.x-v1.4.2.jar"
                       },
                       {
                           "file":  "marketfronts-fabric-26.3-1.0.0.jar",
-                          "sha512":  "a47b819e8b1c9c1c5b681dd9f74a0b2717a8f7cb38b7108c2adc4b1266e78a634806ace7da10f5d62465d9b90b3d8939ed331141c4162000b57d7a660576a9c0"
+                          "sha512":  "a47b819e8b1c9c1c5b681dd9f74a0b2717a8f7cb38b7108c2adc4b1266e78a634806ace7da10f5d62465d9b90b3d8939ed331141c4162000b57d7a660576a9c0",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/marketfronts-fabric-26.3-1.0.0.jar"
                       },
                       {
                           "file":  "modern-living-fabric-0.1.0.jar",
-                          "sha512":  "132ba6d4d56e099a99d63085d9b4599e942d4a555b69ee06a6fb935b11ecdaac4193f66d65987e81123cbe98f3c27c2bd0301a57510f9ca5551ee0fe63e3cb1e"
+                          "sha512":  "132ba6d4d56e099a99d63085d9b4599e942d4a555b69ee06a6fb935b11ecdaac4193f66d65987e81123cbe98f3c27c2bd0301a57510f9ca5551ee0fe63e3cb1e",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/modern-living-fabric-0.1.0.jar"
                       },
                       {
                           "file":  "newyearcounter-1.0.0.jar",
-                          "sha512":  "3b3232973c4cce00a12ba15745c2cd68f26a7bd5dc62ef3291cc38ce3cfed73461e1726f2d2c6f4a56088894da8eb551f6a8a5144c0660f40b58a00e8eebdf28"
+                          "sha512":  "3b3232973c4cce00a12ba15745c2cd68f26a7bd5dc62ef3291cc38ce3cfed73461e1726f2d2c6f4a56088894da8eb551f6a8a5144c0660f40b58a00e8eebdf28",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/newyearcounter-1.0.0.jar"
                       },
                       {
                           "file":  "petal_lullaby-fabric-1.2.0-26.3.jar",
-                          "sha512":  "5469c2460b06a5c192efc56f4f1a9e174e6182ccb3f9345788ff1e4945726b4c5a684703ba8d783dcba617d9f6ab027a08d38a0b8548dec354f98a541a2da916"
+                          "sha512":  "5469c2460b06a5c192efc56f4f1a9e174e6182ccb3f9345788ff1e4945726b4c5a684703ba8d783dcba617d9f6ab027a08d38a0b8548dec354f98a541a2da916",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/petal_lullaby-fabric-1.2.0-26.3.jar"
                       },
                       {
                           "file":  "reel-n-creel-fabric-2.0.0-26.3.jar",
-                          "sha512":  "630198bb703d86067930f46a41ff0ce04322282bea50a343ca96c0cd7a56f8545f009b3bf794eb9657da7a67a0824d8ff24684801159c7569f9fea74f9e5b84f"
+                          "sha512":  "630198bb703d86067930f46a41ff0ce04322282bea50a343ca96c0cd7a56f8545f009b3bf794eb9657da7a67a0824d8ff24684801159c7569f9fea74f9e5b84f",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/reel-n-creel-fabric-2.0.0-26.3.jar"
                       },
                       {
                           "file":  "ssgl-1.2-26.3.jar",
-                          "sha512":  "50b5246a4ef4d45f105aa1eb35b37dc1926bcbb6fb10b30ee35730ba97c4d9a2156d9c45d523188c5e494cd67d168dc3f50c5e2975f7b58311c824dafa99bf73"
+                          "sha512":  "50b5246a4ef4d45f105aa1eb35b37dc1926bcbb6fb10b30ee35730ba97c4d9a2156d9c45d523188c5e494cd67d168dc3f50c5e2975f7b58311c824dafa99bf73",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/ssgl-1.2-26.3.jar"
                       },
                       {
                           "file":  "Sweaters-26.3-0.4.1.jar",
-                          "sha512":  "8a355b9a20b7af8e924e8774a23c94d6670da346cbc37b0bcc8851f77a5a635607c23f7f174743f952f41fa46cbc11a489a5e510bbdcbe45e73f353ec250a271"
+                          "sha512":  "8a355b9a20b7af8e924e8774a23c94d6670da346cbc37b0bcc8851f77a5a635607c23f7f174743f952f41fa46cbc11a489a5e510bbdcbe45e73f353ec250a271",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/Sweaters-26.3-0.4.1.jar"
                       },
                       {
                           "file":  "tinytrains-1.1.0-beta-c6c32ea.jar",
-                          "sha512":  "449d8754b6ff218832f9a727c2ec515e47d9e3e062865a154fee3835f4670c243a6a5c341c984d54d33de2932c2a2725c5e26789916a3be2baa68b8bec9c946f"
+                          "sha512":  "449d8754b6ff218832f9a727c2ec515e47d9e3e062865a154fee3835f4670c243a6a5c341c984d54d33de2932c2a2725c5e26789916a3be2baa68b8bec9c946f",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/tinytrains-1.1.0-beta-c6c32ea.jar"
                       },
                       {
                           "file":  "wick-1.0.0mc26.3.jar",
-                          "sha512":  "af1ccc954fd0cac8129ac2f99baed7eba68645b6e220726a68e3a98cdb8e87e52c0beb2c1ac7dfede65f1f2afe6ba082b6c8de38dc00c41891289f77e433580f"
+                          "sha512":  "af1ccc954fd0cac8129ac2f99baed7eba68645b6e220726a68e3a98cdb8e87e52c0beb2c1ac7dfede65f1f2afe6ba082b6c8de38dc00c41891289f77e433580f",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/wick-1.0.0mc26.3.jar"
                       },
                       {
                           "file":  "winterly-continued-0.11.2-mc26.3.jar",
-                          "sha512":  "769171d8cb5b9ba300ae50b95b70a6c5afc5d9fea9811e770d815e99bb69ff3a2ebf78dfb7a84d4f481152213679b43e4678a95a1fa9584edf8c4938fee92a18"
+                          "sha512":  "769171d8cb5b9ba300ae50b95b70a6c5afc5d9fea9811e770d815e99bb69ff3a2ebf78dfb7a84d4f481152213679b43e4678a95a1fa9584edf8c4938fee92a18",
+                          "url":  "https://raw.githubusercontent.com/pablonskcr54/newyear2027-pack/main/localmods/winterly-continued-0.11.2-mc26.3.jar"
                       }
                   ],
     "packs":  [
