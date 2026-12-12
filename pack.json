@@ -1,5 +1,6 @@
 {
     "name":  "NewYear2027",
+    "version":  "1.0.0",
     "minecraft":  "26.3",
     "fabricLoader":  "0.20.1",
     "mods":  [
